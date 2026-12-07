@@ -14,3 +14,5 @@
   .nav-links{flex:1;width:auto;justify-content:flex-end;gap:2px}
   .nav-links a{display:flex;min-height:44px;align-items:center;justify-content:center;padding:7px 8px;font-size:.78rem;white-space:nowrap}
 }
+
+.intro-grid .card-number{color:var(--ink)}
